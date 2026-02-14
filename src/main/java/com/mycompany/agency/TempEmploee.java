@@ -3,8 +3,8 @@ package com.mycompany.agency;
 
 
     // TODO 1: Make TempEmploee a child of StaffEmploee
-
-public class TempEmploee 
+    // TODO 2: Extends class
+public class TempEmploee extends StaffEmployee
 {
     private int hoursWorked;
 
@@ -26,7 +26,7 @@ public class TempEmploee
     //-----------------------------------------------------------------
     public void addHours(int moreHours)
     {
-        
+        hoursWorked += moreHours;
     }
 
     //-----------------------------------------------------------------
@@ -34,6 +34,10 @@ public class TempEmploee
     //-----------------------------------------------------------------
     public double pay()
     {
+        // TODO 3: Create a formula and store and return to get payment
+        double payment = payRate * hoursWorked;
+        hoursWorked = 0;
+        return payment;
 
     }
 
@@ -42,6 +46,9 @@ public class TempEmploee
     //-----------------------------------------------------------------
     public String toString()
     {
+        // TODO : Return the hours worked super string
+        return super.toString() +
+                "\nCurrent hours: " + hoursWorked;
 
     }
 }
