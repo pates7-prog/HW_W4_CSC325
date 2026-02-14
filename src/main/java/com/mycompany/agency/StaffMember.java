@@ -3,7 +3,8 @@ package com.mycompany.agency;
 
 
 // TODO 1: Make this class work and public
- class StaffMember
+// TODO 2: Made class abstract
+ public abstract class StaffMember
 {
     protected String name;
     protected String address;
@@ -21,10 +22,14 @@ package com.mycompany.agency;
     }
 
     //-----------------------------------------------------------------
-    // TODO 2: Returns a string including the basic employee information.
+    // TODO 3: Returns a string including the basic employee information.
     //-----------------------------------------------------------------
     public String toString()
     {
+        // TODO 4: ToString to return name and address
+        return " Name: " + name + "\n" +
+                "Address: " + address + "\n" +
+                "Phone: " + phone;
 
     }
 

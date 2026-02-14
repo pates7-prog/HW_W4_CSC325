@@ -2,7 +2,8 @@ package com.mycompany.agency;
 
 
     // TODO 1: Make Executive a child of StaffEmploee
-public class Executive 
+    // FIXME Extend class
+public class Executive extends StaffEmployee
 {
     private double bonus;
 
@@ -32,6 +33,10 @@ public class Executive
     //-----------------------------------------------------------------
     public double pay()
     {
+        // TODO create payment formula and store
+        double payment = payRate + bonus;
+        bonus = 0;
+        return payment;
        
     }
 }
